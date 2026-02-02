@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voting Poll</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container my-5">
+      <h1 class="text-center text-muted mb-3">
+        Official National Party Voting Platform
+      </h1>
+      <h3 class="text-center mb-4">Vote for Your Preferred Party</h3>
+
+      <!-- Voting Poll -->
+      <div class="poll-wrapper d-flex justify-content-center gap-4 flex-wrap">
+        <!-- Party 1 -->
+        <div class="poll-card text-center">
+          <div class="score" id="apcDisplayVoteCount">0</div>
+          <img src="APC.png" alt="Party 1 Logo" class="party-logo" />
+          <h5>APC</h5>
+          <button class="apvVoteBtn">Vote</button>
+        </div>
+
+        <!-- Party 2 -->
+        <div class="poll-card text-center">
+          <div class="score" id="pdpDisplayVoteCount">0</div>
+          <img src="PDP.jpg" alt="Party 2 Logo" class="party-logo" />
+          <h5>PDP</h5>
+          <button class="pdpVote-btn">Vote</button>
+        </div>
+
+        <!-- Party 3 -->
+        <div class="poll-card text-center">
+          <div class="score" id="accordDisplayVoteCount">0</div>
+          <img src="ACCORD.jpg" alt="Party 3 Logo" class="party-logo" />
+          <h5>ACCORD</h5>
+          <button class="accordVote-btn">Vote</button>
+        </div>
+      </div>
+      <div class="poll-note mt-4 text-center">
+        <small>
+          <strong>Note:</strong> Each voter is allowed to vote only once. Any
+          attempt to vote multiple times may lead to disqualification.
+        </small>
+      </div>
+    </div>
+  </body>
+</html>
